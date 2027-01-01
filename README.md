@@ -2,6 +2,8 @@
 
 DuckDuckGo's [!bangs](https://duckduckgo.com/bangs), self-hosted. `!w Pablo Picasso` redirects to Wikipedia, `!gh nixpkgs` to a GitHub search. The bangs are held in memory, and Hushbang itself never contacts another site.
 
+This program has been entirely written by Claude Opus 5.6 with minimal developer review. Review the code and use it at your own risk.
+
 ## Use
 
 - **The page**, `/`: type a query and press Enter.
